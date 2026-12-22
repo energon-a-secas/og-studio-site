@@ -31,7 +31,7 @@ export function buildGalleryGrid() {
     header.innerHTML = `
       <div>
         <div class="card-title" style="color:${site.accent}">${site.title}</div>
-        <div class="card-domain">${site.domain}</div>
+        <div class="card-domain">${site.soon ? 'Coming soon' : site.domain}</div>
       </div>
     `;
 

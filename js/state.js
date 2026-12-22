@@ -3,7 +3,7 @@ export const H = 630;
 
 export const sites = [
   { id: 'apps', title: 'Neorgon Apps', subtitle: 'Apps para iPhone, con ayuda y privacidad', accent: '#cd60cc', domain: 'apps.neorgon.com' },
-  { id: 'palette-forge', title: 'Palette Forge', subtitle: 'Palettes that pass contrast, on real UI', accent: '#bc8cd0', domain: 'paletteforge.neorgon.com' },
+  { id: 'palette-forge', title: 'Palette Forge', subtitle: 'Palettes that pass contrast, on real UI', accent: '#bc8cd0', domain: 'paletteforge.neorgon.com', soon: true },
   { id: 'parley', title: 'Parley', subtitle: 'Chat UI patterns from real products', accent: '#f472b6', domain: 'parley.neorgon.com' },
   { id: 'hobbyorbit', title: 'Hobby Orbit', subtitle: 'A little room for what draws you', accent: '#fca5a5', domain: 'hobbyorbit.neorgon.com' },
   { id: 'playtrace', title: 'Playtrace', subtitle: 'Discover games. Follow what happens next.', accent: '#f9b73f', domain: 'playtrace.neorgon.com' },
